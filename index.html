@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GECHO-WEBSITE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="logo">
+        <h1>gecho-website</h1>
+        <h3>TECHNOLOGY YIMARU</h3>
+    </div>
+    <div class="navbar" id="mynavbar">
+        <a href="#">HOME</a>
+        <a href="#">DESIGN</a>
+        <div class="dropdown">
+            <button class="dropdownbtn">Tutorials</button>
+            <div class="dropdown-list">
+                 <a href="#">HTML</a>
+                  <a href="#">CSS</a>
+                   <a href="#">JAVASCRIPT</a>
+                    <a href="#">REACT</a>
+                     <a href="#">PYTHON</a>
+            </div>
+        </div>
+        <a href="#">CONTACT</a>
+        <a href="#">ABOUT</a>
+        <a href="#" class="ri">LOGIN</a>
+        <a href="#" class="ri">SIGNUP</a>
+        <a href="javascript:void(0);"style="font-size:15px;" class="icon" 
+        onclick="myFunction()">&#9776;</a>
+    </div>
+    <div class="cont">
+        <h1> learn <br> <span>technology</span></h1>
+        <p>Technology is crucial because it simplifies our lives and solves complex problems. It connects people across the globe instantly, provides access to vast information, and automates tedious tasks, making us more efficient. From life-saving medical equipment to the smartphones we use daily, technology drives progress in every field, fuels innovation, and is a key force in shaping a better future.
+
+</p>
+<button class="learn"><a href="#">start now</a></button>
+    </div>
+   <script>
+    function myFunction() {
+        var x= document.getElementById("mynavbar");
+        if(x.className==="navbar"){
+            x.className+="responsive";
+        }
+        else{
+            x.className="navbar";
+        }
+        
+    }
+   </script> 
+</body>
+</html>
